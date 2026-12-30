@@ -12,6 +12,6 @@ loquat
 
 Alternatively, run `brew tap franciszamora/loquat` once and then `brew install loquat`. The formula verifies the release archive with SHA-256 and installs its bundled dependency wheels in a private Python environment.
 
-For upgrades, run `brew update` and `brew upgrade franciszamora/loquat/loquat`. Re-register the browser bridge with `loquat browser install` and load the updated extension folder after upgrading. If you use scheduled backups, run `loquat schedule remove` and then `loquat schedule install`.
+For upgrades, run `brew update` and `brew upgrade franciszamora/loquat/loquat`. From 0.8.2, Chrome capture and hourly backups follow upgrades. When upgrading from an older version, run `loquat browser install` and `loquat schedule install` once if you use them, and load the extension from `~/.loquat/extension`.
 
 See the [setup and recovery guide](https://github.com/FrancisZamora/loquat#make-your-first-backup).
