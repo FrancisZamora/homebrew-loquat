@@ -1,9 +1,9 @@
 class Loquat < Formula
   desc "Back up AI conversations and memories to an encrypted local vault"
   homepage "https://github.com/FrancisZamora/loquat"
-  url "https://github.com/FrancisZamora/loquat/releases/download/v0.7.0/loquat-0.7.0-macos.tar.gz"
-  version "0.7.0"
-  sha256 "5ad5f4346b6034d6991b9822b6d956f2b647014c7eedf11a4c162d12013076a8"
+  url "https://github.com/FrancisZamora/loquat/releases/download/v0.7.1/loquat-0.7.1-macos.tar.gz"
+  version "0.7.1"
+  sha256 "24246b46987ba34b7ffac957d1c97e47fab4169ba755afcaabea346af1e2b81e"
   license "MIT"
 
   depends_on :macos
