@@ -1,12 +1,11 @@
 class Loquat < Formula
   desc "Back up AI conversations and memories to an encrypted local vault"
   homepage "https://github.com/FrancisZamora/loquat"
-  url "https://github.com/FrancisZamora/loquat/releases/download/v0.5.0/loquat-0.5.0-arm64.tar.gz"
-  version "0.5.0"
-  sha256 "14bd769865147ffda7be2789678166a75c8d1c35bbbbff23128324a11b84aef7"
+  url "https://github.com/FrancisZamora/loquat/releases/download/v0.6.0/loquat-0.6.0-macos.tar.gz"
+  version "0.6.0"
+  sha256 "b7e9020fff66c26f56324793fd183fee1b33ce5a5f325ba7e41a06950d65eedf"
   license "MIT"
 
-  depends_on arch: :arm64
   depends_on :macos
   depends_on "python@3.13"
 
@@ -14,7 +13,7 @@ class Loquat < Formula
     python = Formula["python@3.13"].opt_bin/"python3.13"
     system python, "-m", "venv", libexec/"runtime"
     system libexec/"runtime/bin/python", "-m", "pip", "install", "--no-index",
-           "--find-links=wheels", "cryptography==51.0.1"
+           "--find-links=wheels", "pycryptodomex==3.24.2"
     libexec.install "loquat.py", "extension"
     (bin/"loquat").write <<~SCRIPT
       #!/bin/sh
